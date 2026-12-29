@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cexysjj7t1gs0"]
+
+[ext_resource type="Texture2D" uid="uid://b0oecvqp71tql" path="res://asstes/Background/background.png" id="1_u52ul"]
+[ext_resource type="PackedScene" uid="uid://br7a1gvf5123r" path="res://player.tscn" id="2_vonw3"]
+[ext_resource type="PackedScene" uid="uid://cqcxvt3gqy63h" path="res://asteroid.tscn" id="3_oi3di"]
+
+[node name="level" type="Node2D" unique_id=360178029]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=750566917]
+position = Vector2(570, 350)
+texture = ExtResource("1_u52ul")
+
+[node name="player" parent="." unique_id=435771576 instance=ExtResource("2_vonw3")]
+
+[node name="Asteroid" parent="player" unique_id=1614607823 instance=ExtResource("3_oi3di")]
+position = Vector2(230, 0)
